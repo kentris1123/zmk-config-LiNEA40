@@ -164,17 +164,17 @@
         mouse_layer {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
         };
 
         lower_layer {
             bindings = <
-&kp HOME   &kp END   &kp TAB   &kp DEL    &kp INS                      &none   &none     &trans    &none     &none
-&kp PG_UP  &kp TAB   &kp UP    &kp BSPC   &kp ENTER                    &none   &mkp MB1  &mkp MB3  &mkp MB2  &none
-&kp PG_DN  &kp LEFT  &kp DOWN  &kp RIGHT  &kp ESC                      &none   &none     &none     &none     &none
+&kp HOME   &kp END   &kp TAB   &kp DEL    &kp INS                      &none   &none     &none     &none     &none
+&kp PG_UP  &kp TAB   &kp UP    &kp BSPC   &kp ENTER                    &none   &none     &none     &none     &none
+&kp PG_DN  &kp LEFT  &kp DOWN  &kp RIGHT  &kp ESC                      &none   &mkp MB1  &mkp MB3  &mkp MB2  &none
 &trans     &trans    &trans    &trans     &trans     &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
@@ -186,7 +186,7 @@
 &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT                    &kp CARET  &kp AMPS  &kp STAR  &kp LPAR  &kp RPAR
 &kp N1    &kp N2  &kp N3    &kp N4    &kp N5                       &kp N6     &kp N7    &kp N8    &kp N9    &kp N0
 &kp F1    &kp F2  &kp F3    &kp F4    &kp F5                       &kp F6     &kp F7    &kp F8    &kp F9    &kp F10
-&trans    &trans  &trans    &trans    &trans     &trans    &trans  &trans               &trans    &kp F11   &kp F12
+&trans    &trans  &trans    &trans    &trans     &trans    &trans  &kp BSLH             &kp PIPE  &kp F11   &kp F12
             >;
         };
 
