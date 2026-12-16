@@ -1,4 +1,8 @@
-# The inorichi driver queries the local layer even with all layer options off.
-if(CONFIG_PMW3610 AND CONFIG_ZMK_SPLIT AND NOT CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
-  target_sources(app PRIVATE ${CMAKE_CURRENT_LIST_DIR}/raw_motion.c)
+if(CONFIG_ZMK_SPLIT_ESB AND (CONFIG_PMW3610_ALT OR CONFIG_ZMK_SPLIT_ROLE_CENTRAL))
+  target_sources(app PRIVATE ${CMAKE_CURRENT_LIST_DIR}/xy.c)
+  if(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+    zephyr_link_options(-Wl,--wrap=zmk_split_transport_central_peripheral_event_handler)
+  else()
+    zephyr_link_options(-Wl,--wrap=zmk_split_peripheral_report_event)
+  endif()
 endif()
