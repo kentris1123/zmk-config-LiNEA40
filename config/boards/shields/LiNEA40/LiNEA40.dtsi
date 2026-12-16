@@ -99,3 +99,15 @@
         status = "disabled";
     };
 };
+
+/ {
+    splits {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        ball_split: input@0 {
+            compatible = "zmk,input-split";
+            reg = <0>;
+            status = "disabled";
+        };
+    };
+};

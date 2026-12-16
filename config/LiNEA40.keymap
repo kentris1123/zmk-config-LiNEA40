@@ -60,10 +60,10 @@
 };
 
 &trackball_listener {
-    input-processors = <&zip_xy_scaler 1 2>;
+    input-processors = <&zip_temp_layer MOUSE 600>, <&zip_xy_scaler 1 2>;
 
     scroller {
-        layers = <LOWER RAISE>;
+        layers = <LOWER RAISE SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             <&zip_xy_scaler 1 16>,
@@ -78,7 +78,7 @@
         compatible = "zmk,conditional-layers";
 
         lower_raise {
-            if-layers = <LOWER RAISE>;
+            if-layers = <LOWER RAISE SCROLL>;
             then-layer = <TRI>;
         };
     };

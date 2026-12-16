@@ -1,0 +1,19 @@
+#include "LiNEA40.dtsi"
+
+&kscan0 {
+    /delete-property/ row-gpios;
+    /delete-property/ diode-direction;
+    compatible = "zmk,kscan-mock";
+    rows = <0>;
+    columns = <0>;
+    events = <0>;
+};
+
+&ball_split {
+    status = "okay";
+};
+
+&trackball_listener {
+    status = "okay";
+    device = <&ball_split>;
+};
