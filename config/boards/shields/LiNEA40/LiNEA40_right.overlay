@@ -57,3 +57,4 @@
     status = "okay";
     device = <&trackball>;
 };
+&uicr { nfct-pins-as-gpios; };
