@@ -49,7 +49,6 @@
         status = "okay";
         compatible = "pixart,pmw3610-alt";
         cpi = <800>;
-        invert-x;
         invert-y;
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_X>;
