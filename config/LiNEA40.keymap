@@ -77,7 +77,7 @@
         compatible = "zmk,conditional-layers";
 
         lower_raise {
-            if-layers = <LOWER RAISE SCROLL>;
+            if-layers = <LOWER RAISE>;
             then-layer = <TRI>;
         };
     };
