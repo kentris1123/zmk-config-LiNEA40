@@ -6,3 +6,8 @@ if(CONFIG_ZMK_SPLIT_ESB AND (CONFIG_PMW3610_ALT OR CONFIG_ZMK_SPLIT_ROLE_CENTRAL
     zephyr_link_libraries(-Wl,--wrap=zmk_split_peripheral_report_event)
   endif()
 endif()
+
+if(CONFIG_ZMK_SPLIT_ESB AND NOT CONFIG_ZMK_SPLIT_ESB_RF_CH_HOP)
+  target_sources(app PRIVATE ${CMAKE_CURRENT_LIST_DIR}/fixed_channel.c)
+  zephyr_link_libraries(-Wl,--wrap=esb_init)
+endif()
